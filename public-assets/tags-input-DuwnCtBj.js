@@ -1,0 +1,8 @@
+import{o as r}from"./rolldown-runtime-CqhhksZQ.js";import{i as o,r as d}from"./vendor-react-y4a1admm.js";import{k as u}from"./ui-password-input-DcMJ_jxv.js";import{qd as m}from"./dashboard-boot-shared-DZp3E3n9.js";import{_ as p,g as c}from"./app-lazy-shared-BoIVKuDw.js";try{(function(){var e=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:typeof self<"u"?self:{},s=new e.Error().stack;s&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[s]="cf4179c1-d00f-48bd-8c0e-6464332112c9",e._sentryDebugIdIdentifier="sentry-dbid-cf4179c1-d00f-48bd-8c0e-6464332112c9")})()}catch{}var a=r(o(),1),t=d(),f=e=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);function g(){return(0,t.jsx)(p,{title:"Tags Input",description:"A text input that converts entries into removable tags. Use for collecting multiple values like email addresses or keywords.",children:(0,t.jsx)(c,{code:`<TagsInput
+  tags={tags}
+  setTags={setTags}
+  inputValue={inputValue}
+  setInputValue={setInputValue}
+  placeholder="Add email and press Enter..."
+  validateItem={(email) => (!isEmail(email) ? "This is not a valid email." : null)}
+/>`,children:(0,t.jsx)(x,{})})})}function x(){const[e,s]=(0,a.useState)(["example@email.com","user@domain.com"]),[n,i]=(0,a.useState)("");return(0,t.jsx)("div",{className:"flex w-full flex-col gap-4",children:(0,t.jsxs)("div",{className:"w-full",children:[(0,t.jsx)(u,{htmlFor:"demo-tags",children:"Email tags"}),(0,t.jsx)(m,{tags:e,setTags:s,inputValue:n,setInputValue:i,placeholder:"Add email and press Enter...",validateItem:l=>f(l)?null:"This is not a valid email."})]})})}var T=g;export{T as component};

@@ -1,0 +1,5 @@
+import{ED as a}from"./app-shared-DOEB0Bip.js";import{_ as i,g as n}from"./app-lazy-shared-BoIVKuDw.js";import{r as o}from"./vendor-react-y4a1admm.js";try{(function(){var e=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:typeof self<"u"?self:{},r=new e.Error().stack;r&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[r]="b83d1dee-4716-4489-a8ac-1ad9b14ecacb",e._sentryDebugIdIdentifier="sentry-dbid-b83d1dee-4716-4489-a8ac-1ad9b14ecacb")})()}catch{}var t=o();function s(){return(0,t.jsxs)(i,{title:"Separator",description:"A visual divider between content sections. Use to create clear boundaries between groups.",children:[(0,t.jsx)(n,{label:"Horizontal",code:"<Separator />",children:(0,t.jsx)(a,{})}),(0,t.jsx)(n,{label:"Vertical",code:`<div className="flex h-8 items-center gap-4">
+  Left
+  <Separator orientation="vertical" />
+  Right
+</div>`,children:(0,t.jsxs)("div",{className:"flex h-8 items-center gap-4",children:["Left",(0,t.jsx)(a,{orientation:"vertical"}),"Right"]})})]})}var p=s;export{p as component};

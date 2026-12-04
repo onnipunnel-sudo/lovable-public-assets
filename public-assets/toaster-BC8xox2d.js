@@ -1,0 +1,12 @@
+import{xB as n}from"./app-shared-DOEB0Bip.js";import{_ as r,g as i}from"./app-lazy-shared-BoIVKuDw.js";import{r as a}from"./vendor-react-y4a1admm.js";try{(function(){var o=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:typeof self<"u"?self:{},t=new o.Error().stack;t&&(o._sentryDebugIds=o._sentryDebugIds||{},o._sentryDebugIds[t]="0b5fb97d-7ccc-4afa-9353-130f063fb80e",o._sentryDebugIdIdentifier="sentry-dbid-0b5fb97d-7ccc-4afa-9353-130f063fb80e")})()}catch{}var e=a();function c(){return(0,e.jsxs)(r,{title:"Toaster",description:"Toast notifications for brief, non-intrusive messages. Use for success confirmations, error alerts, and action feedback.",children:[(0,e.jsxs)(i,{label:"Variants",className:"flex-row flex-wrap",code:`toast("Default toast")
+toast.success("Changes saved")
+toast.error("Something went wrong", { description: "Please try again later." })
+toast.warning("Heads up", { description: "This action cannot be undone." })
+toast.info("Tip", { description: "You can also use keyboard shortcuts." })`,children:[(0,e.jsx)(s,{onClick:()=>n("Default toast"),children:"Default"}),(0,e.jsx)(s,{onClick:()=>n.success("Changes saved"),children:"Success"}),(0,e.jsx)(s,{onClick:()=>n.error("Something went wrong",{description:"Please try again later."}),children:"Error"}),(0,e.jsx)(s,{onClick:()=>n.warning("Heads up",{description:"This action cannot be undone."}),children:"Warning"}),(0,e.jsx)(s,{onClick:()=>n.info("Tip",{description:"You can also use keyboard shortcuts."}),children:"Info"})]}),(0,e.jsx)(i,{label:"Promise",code:`toast.promise(new Promise((resolve) => setTimeout(resolve, 2000)), {
+  loading: "Loading…",
+  success: "Done!",
+  error: "Failed",
+})`,children:(0,e.jsx)(s,{onClick:()=>n.promise(new Promise(o=>setTimeout(o,2e3)),{loading:"Loading…",success:"Done!",error:"Failed"}),children:"Promise (2 s)"})}),(0,e.jsx)(i,{label:"With action",code:`toast("File deleted", {
+  description: "The file has been moved to trash.",
+  action: { label: "Undo", onClick: () => console.log("Undo") },
+})`,children:(0,e.jsx)(s,{onClick:()=>n("File deleted",{description:"The file has been moved to trash.",action:{label:"Undo",onClick:()=>console.log("Undo")}}),children:"With action"})})]})}function s({children:o,onClick:t}){return(0,e.jsx)("button",{type:"button",className:"hover:bg-base-pulse rounded-1.5 border px-3 py-1.5 text-sm",onClick:t,children:o})}var f=c;export{f as component};

@@ -1,0 +1,44 @@
+import{r as o}from"./vendor-react-y4a1admm.js";try{(function(){var s=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:typeof self<"u"?self:{},e=new s.Error().stack;e&&(s._sentryDebugIds=s._sentryDebugIds||{},s._sentryDebugIds[e]="fd2363c5-69fc-426e-8300-143a1496de0c",s._sentryDebugIdIdentifier="sentry-dbid-fd2363c5-69fc-426e-8300-143a1496de0c")})()}catch{}var t=o();function a(s){const e={a:"a",h2:"h2",h3:"h3",li:"li",p:"p",strong:"strong",ul:"ul",...s.components},{Image:n}=e;return n||i("Image",!0),(0,t.jsxs)(t.Fragment,{children:[(0,t.jsxs)(e.p,{children:[(0,t.jsx)(e.a,{href:"https://sentry.io/",children:"Sentry"}),", founded in 2012, is one of the most successful companies in dev tools. Like many companies that started with a product-led growth motion, Sentry has since added a sales motion to increase growth further. "]}),`
+`,(0,t.jsx)(e.p,{children:"Chris De Vylder, CRO at Sentry, joined four years ago and leads sales, customer success, and support. His team’s tooling has always been a constraint. “All the tools that we're using on the sales side are so outdated,” Chris says. Even after many years of trying to make them work, they remain imperfect solutions to pain points that keep hurting. "}),`
+`,(0,t.jsx)(e.p,{children:"Before AI, the only options were buying new tools or accepting the limitations of the ones you already have. With AI, the nature of building software has changed; innovations are coming from people like Chris, people who can use AI tools like Lovable to build precisely what they need. The question now becomes, as Chris says, “What's the art of the possible?”"}),`
+`,(0,t.jsx)(e.h2,{children:"Embracing a new way of building software"}),`
+`,(0,t.jsx)(e.p,{children:"Sentry has fully embraced the AI wave in its customer-facing products, and leaders like Chris are building a series of internal tools made possible by Lovable. "}),`
+`,(0,t.jsxs)(e.p,{children:["Today, Sentry has an agent, called ",(0,t.jsx)(e.a,{href:"https://sentry.io/product/seer/",children:"Seer"}),", that’s built into the product, which automatically performs root cause analysis of detected issues and creates a fix in the form of a pull request developers can evaluate and push. "]}),`
+`,(0,t.jsxs)(e.p,{children:[(0,t.jsx)(e.strong,{children:"“I'm obsessed with AI and I'm trying to get us to keep up with it all,” Chris says."})," But for Chris, keeping up means adopting a new way of building software altogether. "]}),`
+`,(0,t.jsxs)(e.p,{children:["“I started using Lovable on a personal basis,” Chris says. First, it was ",(0,t.jsx)(e.a,{href:"https://lovable.dev/blog/how-to-build-website-from-scratch-guide",children:"a new website"})," for his wife, a dentist, and games for his children; now, he’s building projects to accelerate his team. "]}),`
+`,(0,t.jsx)(e.h2,{children:"Struggling with outdated sales tools"}),`
+`,(0,t.jsx)(e.p,{children:"Sentry has built a strong sales team, but the tools available to them are old, creating friction across their workflow. “Many legacy sales tools were created decades ago, and there’s been no real innovation in the space,” Chris says. "}),`
+`,(0,t.jsx)(e.p,{children:"Seemingly simple tasks became frequent pain points for the team. “It’s very difficult to build an intuitive UI and seamless workflows, especially when you want to combine data about the customer with input from the rep,” Chris says. “Try to capture a set of discovery questions in Salesforce, for example.” "}),`
+`,(0,t.jsx)(e.p,{children:"Until Lovable, this would have been the end of the story. Vendors can’t provide perfect tools, and customers can’t expect every workflow to be shaped to their particular needs. You do the best with what you have. But Chris knew he could do better."}),`
+`,(0,t.jsx)(e.h2,{children:"Becoming a builder"}),`
+`,(0,t.jsxs)(e.p,{children:["Chris hadn't coded since college, but he has always been a builder. The rise of AI means that ",(0,t.jsx)(e.a,{href:"https://lovable.dev/blog/what-is-vibe-coding",children:"coding skills are no longer the bottleneck"}),". “I'm good at defining what I want to build and playing with it,” Chris says, and with Lovable handling the code, builders like Chris can be unleashed. "]}),`
+`,(0,t.jsx)(e.p,{children:"So far, Chris has two projects, one in production and one nearing production. "}),`
+`,(0,t.jsx)(e.h3,{children:"ROI calculator"}),`
+`,(0,t.jsx)(e.p,{children:"The first is an ROI calculator that helps the sales team estimate the value potential customers will see from adopting Seer. Salespeople can:"}),`
+`,(0,t.jsxs)(e.ul,{children:[`
+`,(0,t.jsx)(e.li,{children:"Ask a few simple questions"}),`
+`,(0,t.jsx)(e.li,{children:"Input the answers"}),`
+`,(0,t.jsx)(e.li,{children:"Automatically get an ROI estimate"}),`
+`]}),`
+`,(0,t.jsx)(n,{src:"/content/customers/sentry/customers-sentry-article-1.jpg",alt:"Sentry ROI calculator"}),`
+`,(0,t.jsx)(e.p,{children:"Immediately, salespeople can show prospects, “This is how many hours you save per year. This is the actual cost savings, and this is the cost of our tool. The ROI is right there.”"}),`
+`,(0,t.jsx)(e.p,{children:"Chris estimates it took just one hour with Lovable to build the first version, and another hour to fine-tune it. “I took a screenshot of a pricing spreadsheet, fed it into Lovable, and built the right calculation.” And when pricing changes across deals or as the company evolves, Chris can just rebuild it with the new information. "}),`
+`,(0,t.jsx)(e.p,{children:"The entire sales team has adopted the ROI calculator, and it’s already proving helpful in convincing prospects that Sentry is a good fit for them."}),`
+`,(0,t.jsx)(e.h3,{children:"Sales dashboard"}),`
+`,(0,t.jsx)(e.p,{children:"The second project automates the front-end of the sales cycle. First, it automatically generates a set of discovery questions by pinging a customer GPT with prompts based on an internal library of scenarios and use cases. Salespeople can then narrow down and tweak the questions before contacting the prospect. "}),`
+`,(0,t.jsx)(n,{src:"/content/customers/sentry/customers-sentry-article-2.jpg",alt:"Sentry sales dashboard"}),`
+`,(0,t.jsx)(e.p,{children:"“That's impossible within the confines of Salesforce, or you would have to write a ton of Apex code to make it happen,” Chris explains. "}),`
+`,(0,t.jsx)(e.p,{children:"When sales teams get a request from a customer, the dashboard can also prompt ChatGPT to: "}),`
+`,(0,t.jsxs)(e.ul,{children:[`
+`,(0,t.jsx)(e.li,{children:"Generate an overview of the company"}),`
+`,(0,t.jsx)(e.li,{children:"Identify its strategic priorities"}),`
+`,(0,t.jsx)(e.li,{children:"Find information on the point of contact"}),`
+`]}),`
+`,(0,t.jsxs)(e.p,{children:["It even writes a first draft of the email back to the customer. “This doesn't fit into the standard Salesforce flow,” Chris says. ",(0,t.jsx)(e.strong,{children:"“I can build a process that's very predictable, and it should take most of the time out of a salesperson's planning work for calls.”"})," "]}),`
+`,(0,t.jsx)(e.p,{children:"Eventually, Chris wants to connect this overlay to Salesforce via API or through MCP and take it into production use. "}),`
+`,(0,t.jsx)(e.h2,{children:"The build vs. buy question has changed forever"}),`
+`,(0,t.jsx)(e.p,{children:"Vendors, by definition, serve many customers, and they can’t always serve your needs precisely. There are always gaps, but until now, your only options were accepting the gaps or building a new solution from scratch, which was frequently impractical. "}),`
+`,(0,t.jsxs)(e.p,{children:[(0,t.jsx)(e.strong,{children:"“Tools like Lovable allow you to build layers that connect your applications and make the workflow much more attractive than what we can get with existing tools,”"})," Chris says. As a result, “The build versus buy equation has changed.” "]}),`
+`,(0,t.jsx)(e.p,{children:"With tools like Lovable, everyone can build software, and when everyone can build software, the future of tooling decisions completely changes."}),`
+`,(0,t.jsx)(e.p,{children:"Chris sees apps like these automating entire steps in the sales cycle. He also imagines easily creating custom sites for each customer, with collateral and an action plan, that both the customer and sales rep can update. With Lovable, the line between user and builder blurs, and Chris can be both the leader his team needs and the builder who solves the team’s long-standing problems. "}),`
+`,(0,t.jsx)(e.p,{children:"Already, there’s a clear before and after. “It's hard to imagine that this is not going to change everything we do,” Chris says."})]})}function l(s={}){const{wrapper:e}=s.components||{};return e?(0,t.jsx)(e,{...s,children:(0,t.jsx)(a,{...s})}):a(s)}function i(s,e){throw new Error("Expected "+(e?"component":"object")+" `"+s+"` to be defined: you likely forgot to import, pass, or provide it.")}export{l as default};
